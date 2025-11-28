@@ -1,0 +1,4 @@
+Transport,500000
+Food,1500000
+Bills,1000000
+Health,200000

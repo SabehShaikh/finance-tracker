@@ -1,0 +1,18 @@
+[
+    {
+        "Category": "Transport",
+        "Budget": 500000
+    },
+    {
+        "Category": "Food",
+        "Budget": 1500000
+    },
+    {
+        "Category": "Bills",
+        "Budget": 1000000
+    },
+    {
+        "Category": "Health",
+        "Budget": 200000
+    }
+]
